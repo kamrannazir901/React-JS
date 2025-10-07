@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: white black;
+  outline: none;
+  list-style-position: inside;
+}
+
+.ck-list-bogus-paragraph {
+  display: inline !important;
+}
+
+::placeholder {
+  color: white;
+}
+
+/* For Webkit browsers */
+::-webkit-scrollbar {
+  width: 6px; /* Thin scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: black; /* Scrollbar background */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: white; /* Scrollbar handle */
+  border-radius: 10px;
+}
+
+/* Optional hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ccc;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+/* card icons style */
+
+.card-footer svg,
+.icon {
+  @apply text-[1.8rem] p-1 hover:scale-105 rounded-full cursor-pointer;
+}
+
+.card-footer svg:hover {
+  @apply bg-zinc-800;
+}
+
+.container {
+  @apply max-w-[1600px] m-auto w-full;
+}
+
+.textwrap {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(1);
+  color: antiquewhite;
+  opacity: 1;
+}
+
+.ck-content {
+  border: none !important;
+}
+
+/* CSS */
+.ckeditor-wrapper .ck-toolbar {
+  transition: all 0.2s ease;
+}
+
+.ckeditor-wrapper.hide-toolbar .ck-toolbar {
+  display: none;
+}
+
+.ckeditor-wrapper.show-toolbar .ck-toolbar {
+  display: flex;
+}
+
+.form .ck-editor {
+  padding: 0 !important;
+  border: 1px solid white !important;
+}
+.mygrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+/* Show 3 columns below 1200px */
+@media (max-width: 1199px) {
+  .mygrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Show 2 columns below 800px */
+@media (max-width: 799px) {
+  .mygrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
